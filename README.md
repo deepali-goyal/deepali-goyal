@@ -5,7 +5,7 @@ I'm Deepali goyal
 💻 Passionate about coding and software development.
 
 - 🌱 I’m currently learning ...
-- - Java
+- Java
 - DSA
 - HTML
 - CSS
