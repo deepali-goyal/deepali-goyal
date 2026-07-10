@@ -11,5 +11,5 @@ I'm Deepali goyal
 - CSS
 - JavaScript
 - Git & GitHub
-- 📫 How to reach me:depaliihoi@gmail.com 
+- 📫 How to reach me:deepaliihoi@gmail.com 
 
